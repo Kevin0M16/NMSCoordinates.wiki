@@ -1,7 +1,7 @@
 ## Freighter Battle Help
 
 1. Go to the space station and exit the ship for an auto-save.
-2. Use NMSCoordinates to trigger a freighter battle using the "Trigger freighter battle" button on v1.1.11+
+2. Use NMSCoordinates to trigger a freighter battle using the "Trigger freighter battle" button on the "Manual Travel" Tab (v1.1.11+)
 3. Go back to the game and reload your save.
 4. Warp to another system, I go to Wealthy systems.
 5. When you finish warping you should see a freighter battle
