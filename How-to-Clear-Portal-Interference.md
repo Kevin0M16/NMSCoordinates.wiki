@@ -5,3 +5,5 @@
 3. Check the Portal Interference Status in the middle of the page. If True, Portal Interference is found.
 4. Click the "Clear Interference" button and confirm.
 
+
+_Note: Every time a change is made to your save file a backup .zip is created in the \backup folder. These backups are named savebackup_(slot)_(date-time).zip. Revert back to the previous save easily with the Save Manager._
