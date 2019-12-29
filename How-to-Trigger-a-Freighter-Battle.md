@@ -8,5 +8,8 @@
 6. Check the freighter and if it's something you like, complete the battle.
 7. If you don't like the freighter, reload your save then warp to another wealthy system.
 
+***
 
-_Note: Every time a change is made to your save file a backup .zip is created in the \backup folder. These backups are named savebackup_(slot)_(date-time).zip. Revert back to the previous save easily with the Save Manager._
+_Note: Every time a change is made to your save file a backup .zip is created in the \backup folder. These backups are named savebackup_(slot)_(date-time).zip. Revert back to the previous save easily with the Save Manager or manually moving files._
+
+![screenshot png](https://kevin0m16.github.io/NMSCoordinates/images/ss4.png)
