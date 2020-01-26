@@ -1,4 +1,4 @@
-# Coordinates Share Tab Help
+## Coordinates Share Tab Help
 
 1. Go to File --> Backups --> backup discoveries to .txt and save all your locations to a txt file in .backup. These are accessed on the Coordinate Share Tab.
 2. View location files on the Coordinate Share tab by double-clicking the file or the load locbackup.txt button.
