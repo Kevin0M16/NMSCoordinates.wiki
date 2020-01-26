@@ -4,6 +4,8 @@
 2. Navigate to the "Base and Space Station" tab.
 3. Check the Portal Interference Status in the middle of the page. If True, Portal Interference is found.
 4. Click the "Clear Interference" button and confirm.
+5. RELOAD this SAVE in NMS.
+6. Base building and the galactic map are now unlocked.
 
 ***
 
