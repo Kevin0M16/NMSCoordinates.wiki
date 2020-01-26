@@ -18,5 +18,5 @@ NMSCoordinates is an app for No Man’s Sky which allows you to view all your di
 * NMSCoordinates checks for the latest version and shows at the top-right if a newer version is available.
 
 ## Requirements
-The current version of NMSCoordinates requires No Man's Sky Beyond or Synthesis 2.2-2.23
+The current version of NMSCoordinates requires No Man's Sky Beyond or Synthesis 2.2-2.26
 - Windows 10 and .NET Framework 4.7.2 (Not tested on other versions)
