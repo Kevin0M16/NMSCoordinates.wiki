@@ -16,5 +16,5 @@
 
 6. I messed up and now I want to revert back to an older save what do I do?
    - All saves are backed up on the startup of NMSC in the backup\saves directory. Use one of these ways:
-     1. Go to File --> Open Backup Folder then open saves directory. These are your saves in .zip files with date and time
+     1. Go to File --> Open Backup Folder then open saves directory. These are your saves in .zip files savebackup(slot)(date-time).zip or nms-backup(date-time).zip
      2. Use Save File Manager at File --> Save File Manager. Simply remove what you don't want on the right and replace with the left.
